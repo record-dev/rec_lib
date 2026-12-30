@@ -11,7 +11,7 @@
 
 fx_version 'cerulean'
 game 'gta5'
-version '1.8.3'
+version '0.10.2'
 lua54 'yes'
 
 author 'Ⓒ RE:CORD | @Nazu'
